@@ -4,7 +4,7 @@
   "description": "xxl-job-node admin: scheduling center (kernel + REST API)",
   "type": "module",
   "main": "src/index.ts",
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "MIT",
   "scripts": {
     "dev": "tsx watch src/index.ts",
     "start": "tsx src/index.ts",

@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "xxl-job-node frameless executor sample",
   "type": "module",
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "MIT",
   "scripts": {
     "dev": "tsx src/index.ts",
     "start": "tsx src/index.ts",
