@@ -2,7 +2,7 @@
 
 [![Node.js >= 20](https://img.shields.io/badge/node-%3E%3D20-green)](https://nodejs.org)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-blue)](https://www.typescriptlang.org)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-yellow.svg)](./LICENSE)
 [![React](https://img.shields.io/badge/UI-React%20%2B%20shadcn%2Fui-purple)](https://ui.shadcn.com)
 
 参考 [xxl-job](https://github.com/xuxueli/xxl-job) 3.5.x 架构复刻的 **Node.js / TypeScript** 分布式任务调度平台。调度模型、通信协议、数据库表结构与 Java 版对齐（部分端点语义一致），执行层替换为 Node 异步模型，并针对 Node 特性做了增强（worker_threads 真强杀、AsyncLocalStorage 上下文）。
@@ -208,7 +208,7 @@ MySQL 首次启动自动执行 `doc/db/tables_xxl_job.sql`；web（nginx :5173�
 
 ## License
 
-MIT
+MIT + NO CLAUDE License (MITNC-1.0)
 
 ## 致谢
 
@@ -222,4 +222,4 @@ MIT
 
 ## License
 
-[MIT](./LICENSE) © esyion
+[MITNC-1.0](./LICENSE) © esyion
